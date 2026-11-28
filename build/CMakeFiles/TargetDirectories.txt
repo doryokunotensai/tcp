@@ -1,0 +1,4 @@
+/Users/dikpaal/Desktop/main/code/projects/tcp/build/CMakeFiles/client.dir
+/Users/dikpaal/Desktop/main/code/projects/tcp/build/CMakeFiles/server.dir
+/Users/dikpaal/Desktop/main/code/projects/tcp/build/CMakeFiles/edit_cache.dir
+/Users/dikpaal/Desktop/main/code/projects/tcp/build/CMakeFiles/rebuild_cache.dir

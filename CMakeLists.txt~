@@ -1,0 +1,16 @@
+cmake_minimum_required(VERSION 3.15)
+project(tcp CXX)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
+add_executable(app
+	client.cpp)
+
+# Point to your extracted Asio include directory
+target_include_directories(app PRIVATE "/Users/dikpaal/dev/asio-1.38.2/include")
+
+find_package(Threads REQUIRED)
+target_link_libraries(app PRIVATE Threads::Threads)
